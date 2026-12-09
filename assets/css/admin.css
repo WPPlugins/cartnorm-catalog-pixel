@@ -1,0 +1,42 @@
+/* Cartnorm Catalog & Pixel — admin. Calm colours: green for done, amber for things to check. */
+.cartnorm-cp .nav-tab-wrapper { margin-bottom: 16px; }
+.cartnorm-cp-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 4px 20px 16px; margin: 0 0 20px; max-width: 980px; }
+.cartnorm-cp-card h2 { font-size: 15px; margin: 16px 0 8px; }
+.cartnorm-cp-checks { max-width: 980px; margin: 0 0 24px; }
+.cartnorm-cp-checks li { background: #fff; border: 1px solid #dcdcde; border-left-width: 4px; border-radius: 4px; padding: 10px 14px; margin: 0 0 8px; line-height: 1.6; }
+.cartnorm-cp-checks li.is-ok { border-left-color: #00a32a; }
+.cartnorm-cp-checks li.is-warn { border-left-color: #dba617; }
+.cartnorm-cp-checks li.is-todo { border-left-color: #2271b1; }
+.cartnorm-cp-checks li.is-info { border-left-color: #8c8f94; }
+.cartnorm-cp-checks li a { margin-left: 6px; }
+.cartnorm-cp-badge { display: inline-block; min-width: 52px; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: #50575e; margin-right: 8px; }
+.cartnorm-cp-checks .is-ok .cartnorm-cp-badge { color: #007017; }
+.cartnorm-cp-checks .is-warn .cartnorm-cp-badge { color: #8a6100; }
+.cartnorm-cp-steps { max-width: 980px; }
+.cartnorm-cp-steps li { margin-bottom: 8px; }
+.cartnorm-cp-cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 6px 18px; max-width: 760px; }
+.cartnorm-cp-inline { display: inline-block; margin: 0 8px 8px 0; }
+.cartnorm-cp-facts { list-style: disc; margin-left: 20px; }
+.cartnorm-cp-facts .is-warn { color: #8a6100; }
+.cartnorm-cp-tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 10px; background: #f0f0f1; color: #50575e; margin-right: 4px; }
+.cartnorm-cp-tag.is-out, .cartnorm-cp-tag.is-failed { background: #fcf0d6; color: #7a5600; }
+.cartnorm-cp-tag.is-sent { background: #e6f4ea; color: #00661a; }
+.cartnorm-cp-tag.is-note, .cartnorm-cp-tag.is-queued { background: #eef4fa; color: #1d4f7c; }
+.cartnorm-cp-report td { vertical-align: top; }
+.cartnorm-cp-lead { font-size: 14px; max-width: 760px; }
+.cartnorm-cp-pro { border-style: dashed; }
+.cartnorm-cp-gpc { position: relative; display: inline-block; max-width: 100%; }
+.cartnorm-cp-gpc-list { top: 100%; left: 0; }
+.cartnorm-cp-gpc-list { display: none; position: absolute; z-index: 50; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,.08); max-height: 280px; overflow-y: auto; width: min(560px, 90vw); }
+.cartnorm-cp-gpc-list.is-open { display: block; }
+.cartnorm-cp-gpc-item { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 6px 10px; cursor: pointer; font-size: 13px; }
+.cartnorm-cp-gpc-item:hover, .cartnorm-cp-gpc-item:focus { background: #f0f6fc; }
+.cartnorm-cp-extra { border: 1px solid #dcdcde; border-radius: 4px; padding: 10px 14px; margin: 0 0 14px; }
+.cartnorm-cp-extra legend { font-weight: 600; padding: 0 4px; }
+.cartnorm-cp-extra-head { margin-bottom: 10px; }
+.cartnorm-cp-extra-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; max-width: 760px; }
+.cartnorm-cp-extra-grid label { display: flex; flex-direction: column; gap: 4px; }
+.cartnorm-cp-extra-grid select { width: 100%; }
+.cartnorm-cp-extra-foot label { margin-right: 14px; }
+.cartnorm-cp-cols label { display: flex; flex-direction: column; gap: 4px; }
+.cartnorm-cp-cols label:has(input[type=checkbox]) { flex-direction: row; align-items: center; }
